@@ -182,12 +182,51 @@
         <h2>Technical projects</h2>
         <p class="lead">Research projects in computational physics, quantum optics, and materials science. My Discovery Project is featured first, followed by my earlier research work.</p>
 
+        <!-- ========== DISCOVERY PROJECT FEATURE ==========
+             Replace every yellow [PLACEHOLDER] with your own text, then delete class="ph".
+             Requirements: 400+ words total, and at least one photo or video that YOU took or made. -->
         <article class="feature" id="discovery">
           <header class="feature-head">
             <p class="badge">Discovery Project Feature</p>
-            <h3>Coming soon</h3>
+            <h3><span>Ultrasonic "Parking Sensor" Distance Alarm</span></h3>
+            <p class="meta"><span>Solo Project | Fall 2026 | Arduino</span></p>
           </header>
-          <p>My Discovery Project is in progress. This section will describe the problem, the process, and the outcome, with photos of the finished project, before the Discovery Project Showcase.</p>
+
+          <div class="feature-body">
+            <div class="prose">
+              <h4>The idea</h4>
+              <p><span>My idea was to build a simple ultrasonic distance sensor, similar to a car parking sensor, that could alert the user when an object is within a certain distance. I used an HC-SR04 ultrasonic sensor with an Arduino Uno to measure distances to nearby objects and trigger a buzzer when an object was detected within a certain range.</span></p>
+
+              <h4>Project progress</h4>
+              <p><span>In October, I began by researching the HC-SR04 ultrasonic sensor and learning how to integrate it with the Arduino Uno using online resources and youtube tutorials. I then designed the circuit and wrote the code to control the sensor and buzzer with materials from the Hive, troubleshooting and debugging issues as they arose. 
+                I was able to build a functional prototype by the end of November that met the basic requirement of beeping when an object was detected with the predefined range, but I did not have time to implement additional features, such as beeping more frequently the closer the object is or adding LED indicators.</span></p>
+
+              <h4>Successes and failures</h4>
+              <p><span>One major roadblock I had to overcome was inavailability of components. The buzzer I had planned to use was out of stock, so I had to use the one that was available, which required more current than the Arduino's digital output pins could supply. To overcome this, I had to incorporate an NPN transistor, a 1 kΩ resistor, a 10 kΩ resistor, and a flyback diode so the buzzer safely draws current from the 5V power supply.</span></p>
+
+              <h4>ECE skills gained</h4>
+              <p><span>I learned how to integrate hardware components with microcontrollers, design circuits, and write code to control electronic systems. I also gained experience troubleshooting and debugging hardware and software.</span></p>
+
+              <h4>Final thoughts</h4>
+              <p><span>Overall, this project was a great learning experience and ECE starter project for me. It was fun to design and implement, and it definitely reinforced my interested in ECE. It's also made me more interested in the Devices and Sensing & Exploration tracks than before, and I might consider choosing them in the future.</span></p>
+              <!-- To add a header, copy an <h4> and <p> pair. -->
+            </div>
+
+            <div class="feature-media">
+              <figure>
+                <!-- REQUIRED: at least one photo or video you took or made of the project.
+                     Replace this box with: <img src="assets/discovery1.jpg" alt="Describe the photo"> -->
+                <img src="assets/UltrasonicSensor.jpg" alt="This is a close-up photo of the ultrasonic sensor and buzzer connected to the Arduino Uno">
+                <figcaption><span>Close-up of the ultrasonic sensor and buzzer</span></figcaption>
+              </figure>
+              <figure>
+              <!-- OPTIONAL VIDEO: delete this line, or replace it with an embed such as
+              <div class="video"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Project demo" allowfullscreen></iframe></div> -->
+              <div class="video">
+                <iframe src="https://www.youtube.com/embed/FWEJHGPo_vA" title="Demo of my ultrasonic parking sensor distance alarm" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
         </article>
         
 
